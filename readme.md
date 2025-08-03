@@ -71,5 +71,7 @@ Feel free to reach out via the contact form on the site or connect with me on:
 This project is open source and free to use for personal and educational purposes.
 
 ---
+Then you Check out my portfolio here:
+https://monumental-tarsier-5c2698.netlify.app/#hero
 
 **Made with ❤️ by Gabriel Akinbile**
